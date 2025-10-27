@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أمازون جملة الجملة - لوحة القيادة</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: #f8f9fc;
+      display: flex;
+      height: 100vh;
+      direction: rtl;
+    }
+    .sidebar {
+      width: 250px;
+      background: #2d1b69;
+      color: white;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+    .sidebar h2 {
+      margin-bottom: 40px;
+      font-size: 22px;
+      text-align: center;
+    }
+    .sidebar a {
+      text-decoration: none;
+      color: white;
+      margin: 10px 0;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    .sidebar a:hover {
+      color: #ffb347;
+    }
+    .main {
+      flex: 1;
+      padding: 30px;
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      margin: 0 0 10px 0;
+      font-size: 18px;
+    }
+    .sales {background: #4c6ef5; color: white;}
+    .invoices {background: #ffa94d; color: white;}
+    .customers {background: #ff922b; color: white;}
+    .inventory {background: #20c997; color: white;}
+    .reports {background: #5c7cfa; color: white;}
+    .shipping {background: #868e96; color: white;}
+    .offers {background: #845ef7; color: white;}
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>أمازون جملة الجملة</h2>
+    <a href="#">المبيعات</a>
+    <a href="#">الفواتير</a>
+    <a href="#">العملاء</a>
+    <a href="#">المخزون</a>
+    <a href="#">الشحنات</a>
+    <a href="#">التقارير</a>
+    <a href="#">العروض</a>
+  </div>
+  <div class="main">
+    <h1>لوحة القيادة</h1>
+    <div class="cards">
+      <div class="card sales"><h3>إجمالي المبيعات</h3><p>عرض تفاصيل المبيعات</p></div>
+      <div class="card invoices"><h3>الفواتير</h3><p>عرض الفواتير</p></div>
+      <div class="card customers"><h3>العملاء</h3><p>عرض العملاء</p></div>
+      <div class="card inventory"><h3>المخزون</h3><p>عرض المخزون</p></div>
+      <div class="card shipping"><h3>الشحنات</h3><p>عرض الشحنات</p></div>
+      <div class="card reports"><h3>التقارير</h3><p>عرض التقارير</p></div>
+      <div class="card offers"><h3>العروض</h3><p>تحديث العروض</p></div>
+    </div>
+  </div>
+</body>
+</html>
